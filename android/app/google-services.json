@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "289992860788",
+    "project_id": "optimistic-doodad-l9fkf",
+    "storage_bucket": "optimistic-doodad-l9fkf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289992860788:web:02dbf98d5f9c1db5bc1d21",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBd-w-8ilUbkbTgYTE6_xe5NOcPfelLxAA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "configuration_version": "3"
+}

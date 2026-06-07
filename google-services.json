@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "289992860788",
+    "project_id": "optimistic-doodad-l9fkf",
+    "storage_bucket": "optimistic-doodad-l9fkf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289992860788:android:4f7c10cf48cfa378bc1d21",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "289992860788-8n999hsp155ben9tr8ko8rhhm8g68ph8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.app",
+            "certificate_hash": "3bdaa27b3550e15d85065dde8e72087e550f7d06"
+          }
+        },
+        {
+          "client_id": "289992860788-oes5inmvv3qmf5qjamplelrgvngs1nqi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGCDhKNHLZdl7vloO6wf2JgF0e5YtfhvA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "289992860788-oes5inmvv3qmf5qjamplelrgvngs1nqi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

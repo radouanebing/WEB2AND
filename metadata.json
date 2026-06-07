@@ -1,0 +1,6 @@
+{
+  "name": "Web2Android Studio Builder Pro",
+  "description": "Enterprise-grade web to Android Studio developer conversion and automation studio. Detect frameworks, synchronize Capacitor pipelines, compile APK/AAB builds, and generate modular Kotlin resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
